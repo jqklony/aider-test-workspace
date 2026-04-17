@@ -1,5 +1,5 @@
-def saludar(nombre):
+def saludar(nombre="Mundo"):
     return f"Hola {nombre}!"
 
 if __name__ == "__main__":
-    print(saludar("Julian"))
+    print(saludar())
